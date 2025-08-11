@@ -1,0 +1,70 @@
+{
+	"editor.formatOnType": true,
+	"editor.formatOnSave": true,
+	"editor.formatOnPaste": true,
+	"editor.wordWrap": "on",
+
+	// Set Biome as the default formatter
+	"editor.defaultFormatter": "biomejs.biome",
+
+	// Biome code actions on save (import sorting, lint fixes)
+	"editor.codeActionsOnSave": {
+		"source.fixAll": "always",
+		"source.organizeImports": "always",
+		"source.fixAll.biome": "always",
+		"source.organizeImports.biome": "always"
+	},
+
+	// Disable built-in validation and other linters/formatters
+	"javascript.validate.enable": false,
+	"eslint.enable": false,
+	"prettier.enable": false,
+
+	// Emmet settings
+	"emmet.triggerExpansionOnTab": true,
+	"editor.codeLens": true,
+	"emmet.includeLanguages": {
+		"javascript": "javascriptreact"
+	},
+
+	// Auto-update imports on file move
+	"javascript.updateImportsOnFileMove.enabled": "always",
+
+	// Per-language override for Clojure formatting
+	"[clojure]": {
+		"editor.defaultFormatter": "pedrorgirardi.vscode-cljfmt"
+	},
+
+	// UI customizations
+	"workbench.colorCustomizations": {
+		"activityBar.activeBackground": "#2f7c47",
+		"activityBar.background": "#2f7c47",
+		"activityBar.foreground": "#e7e7e7",
+		"activityBar.inactiveForeground": "#e7e7e799",
+		"activityBarBadge.background": "#422c74",
+		"activityBarBadge.foreground": "#e7e7e7",
+		"commandCenter.border": "#e7e7e799",
+		"sash.hoverBorder": "#2f7c47",
+		"statusBar.background": "#215732",
+		"statusBar.foreground": "#e7e7e7",
+		"statusBarItem.hoverBackground": "#2f7c47",
+		"statusBarItem.remoteBackground": "#215732",
+		"statusBarItem.remoteForeground": "#e7e7e7",
+		"titleBar.activeBackground": "#215732",
+		"titleBar.activeForeground": "#e7e7e7",
+		"titleBar.inactiveBackground": "#21573299",
+		"titleBar.inactiveForeground": "#e7e7e799"
+	},
+
+	// Project-specific spelling exceptions
+	"cSpell.words": ["autopopulate", "decentcare", "NDIS", "organisation", "Organisations"],
+
+	// Postman environment popups
+	"postman.settings.dotenv-detection-notification-visibility": false,
+
+	// Peacock theme
+	"peacock.color": "#215732",
+	"[javascriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	}
+}
